@@ -27,7 +27,7 @@ public class pag61_2 {
 	public static int[][] crearMatriz (int filasMax,int filasMin,int columnMax,int columnMin,int numeroMaximo){
 		int[][] matriz=new int[numeroAzar(filasMin,filasMax)][];
 		for (int i=0;i<matriz.length;i++) {
-			int[] completarFilas=new int[]
+			int[] completarFilas=new int[];
 		}
 	}
 	/*
