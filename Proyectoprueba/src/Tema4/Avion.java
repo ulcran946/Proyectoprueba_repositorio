@@ -1,5 +1,6 @@
 package Tema4;
 import java.util.Arrays;
+import java.util.Scanner;
 public class Avion {
 	public static int pedirNumero(Scanner sc, String mensaje, String mensajeError) {
 		int numero = 0;
