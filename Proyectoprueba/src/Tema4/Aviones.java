@@ -26,6 +26,7 @@ public class Aviones {
          int categorias = 0;
          do{
         	 try{
+        		 System.out.println(mensaje);
         		 categorias = sc.nextInt();
         		 control=true;
         		 }catch (Exception ex){
