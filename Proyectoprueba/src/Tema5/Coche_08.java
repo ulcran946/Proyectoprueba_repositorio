@@ -26,6 +26,7 @@ public class Coche_08 {
 		modelo = mod.next();
 		System.out.println("Matricula: "+matricula+" Puerta: "+puerta+" Modelo: "+modelo);
 		
+		
 		mat.close();
 		pue.close();
 		mod.close();
