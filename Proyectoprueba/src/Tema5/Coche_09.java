@@ -4,14 +4,14 @@ import java.util.Objects;
 import java.util.Scanner;
 
 public class Coche_09 {
-	private String matricula;
-	private int puerta;
+	private static String matricula;
+	private static int puerta;
 	private String modelo;
 	
 	public static void main (String[] args) {
-		Coche_09(matricula, puerta, matricula);
+		CocheCompleto(matricula, puerta, matricula);
 	}
-		public Coche_09(String matricula, int puerta,String modelo) {
+		public static void CocheCompleto(String matricula, int puerta,String modelo) {
 		Scanner mat = new Scanner(System.in);
 		System.out.println("Matricula: ");
 		
@@ -24,7 +24,7 @@ public class Coche_09 {
 		matricula = mat.next();
 		puerta = pue.nextInt();
 		modelo = mod.next();
-		System.out.println(matricula+puerta+modelo);
+		System.out.println("Matricula: "+matricula+" Puerta: "+puerta+" Modelo: "+modelo);
 	}
 	public void CocheVacio() {
 		
