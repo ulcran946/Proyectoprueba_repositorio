@@ -25,6 +25,10 @@ public class Coche_09 {
 		puerta = pue.nextInt();
 		modelo = mod.next();
 		System.out.println("Matricula: "+matricula+" Puerta: "+puerta+" Modelo: "+modelo);
+		
+		mat.close();
+		pue.close();
+		mod.close();
 	}
 	public void CocheVacio() {
 		
