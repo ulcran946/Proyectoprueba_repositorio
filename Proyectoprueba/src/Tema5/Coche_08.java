@@ -35,13 +35,4 @@ public class Coche_08 {
 	}
 	
 	
-	
-	
-	/*
-		try {
-			// Prueba aqui
-		} catch (Exception e) {
-			e.printStackTrace();
-		}
-	*/
 }
