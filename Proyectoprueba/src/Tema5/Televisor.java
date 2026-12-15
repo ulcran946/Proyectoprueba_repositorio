@@ -6,7 +6,7 @@ public class Televisor {
 	 private int intensidad;
 	 private int color;
 	 public Televisor() {canal = 1; volumen = 5;color = 1; intensidad = 1; };
-	 public Televisor(int valorCanal) {  
+	/* public Televisor(int valorCanal) {  
 		 setCanal(valorCanal);
 	 }   
 	 public Televisor(int valorVolumen) {  
@@ -17,7 +17,7 @@ public class Televisor {
 	 }   
 	 public Televisor(int valorIntensidad) {  
 		 setVolumen(valorIntensidad);
-	 }   
+	 }   */
 	 //Canal
 	 public void subirCanal() { setCanal(canal + 1); }
 	 public void bajarCanal() { setCanal(canal - 1); }
