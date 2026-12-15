@@ -3,13 +3,13 @@ package Tema5;
 import java.util.Objects;
 import java.util.Scanner;
 
-public class Coche_09 {
+public class Coche_08 {
 	private static String matricula;
 	private static int puerta;
-	private String modelo;
+	private static String modelo;
 	
 	public static void main (String[] args) {
-		CocheCompleto(matricula, puerta, matricula);
+		CocheCompleto(matricula, puerta, modelo);
 	}
 		public static void CocheCompleto(String matricula, int puerta,String modelo) {
 		Scanner mat = new Scanner(System.in);
